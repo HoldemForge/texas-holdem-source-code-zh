@@ -17,7 +17,7 @@
   <a href="https://holdemforge.com/zh/texas-holdem-source-code/">官网</a> ·
   <a href="#交付内容">交付内容</a> ·
   <a href="https://github.com/holdemforge/holdem-core">开源工具库</a> ·
-  <a href="https://github.com/HoldemForge/holdemforge">English</a>
+  <a href="https://github.com/HoldemForge/texas-holdem-source-code">English</a>
 </p>
 
 <p align="center">
@@ -53,7 +53,7 @@ HoldemForge 是一套开箱即用的**德州扑克俱乐部平台源码**。玩�
 
 **玩家**：手机号（支持国际区号）或邮箱验证码注册；找回密码；个人资料、头像和签名；历史牌局与生涯数据；通知和消息中心。
 
-**运营**：超管后台（玩家、俱乐部、广告、官网内容、短信 / 邮件服务商、注册开关）；按俱乐部分配权限的普管后台；两套宣传官网。
+**运营**：主管后台（玩家、俱乐部、广告、官网内容、短信 / 邮件服务商、注册开关）；按俱乐部分配权限的管理员后台；两套宣传官网。
 
 **五种语言**：简体中文、繁體中文、English、日本語、한국어。
 
@@ -83,8 +83,8 @@ flowchart LR
     P["玩家<br/>（浏览器 / 手机网页）"] -->|HTTPS| G["网关<br/>唯一对外入口，含玩家端网页"]
     OP["运营人员"] -->|HTTPS| G
     G -->|WebSocket| S["游戏服务器<br/>Node.js"]
-    G --> M["超管后台"]
-    G --> A["普管后台"]
+    G --> M["主管后台"]
+    G --> A["管理员后台"]
     G --> W["两套官网"]
     S --> DB[("MySQL")]
     S --> R[("Redis")]
@@ -103,7 +103,7 @@ flowchart LR
 
 ## 交付内容
 
-- 完整源码：玩家端、游戏服务器、超管后台、普管后台、两套官网
+- 完整源码：玩家端、游戏服务器、主管后台、管理员后台、两套官网
 - 一键部署包，附空数据库结构
 - 部署指南、换品牌清单、开源组件许可清单
 - 干净的源码快照：不含测试数据，不含第三方密钥
