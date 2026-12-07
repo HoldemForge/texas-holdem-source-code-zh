@@ -130,3 +130,5 @@ HoldemForge 是一家独立的扑克软件工作室，作品包括这套平台�
 - 官网：[holdemforge.com](https://holdemforge.com/zh/)
 
 我们会在 24 小时内回复。
+
+**官方联系方式只有：** 邮箱 hello@holdemforge.com、Telegram @holdemforge。我们不会主动私信你，其他渠道都不是我们。
