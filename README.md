@@ -17,6 +17,7 @@
   <a href="https://holdemforge.com/zh/texas-holdem-source-code/">官网</a> ·
   <a href="#交付内容">交付内容</a> ·
   <a href="https://github.com/holdemforge/holdem-core">开源工具库</a> ·
+  <a href="README.zh-Hant.md">繁體中文</a> ·
   <a href="https://github.com/HoldemForge/texas-holdem-source-code">English</a>
 </p>
 
@@ -113,6 +114,8 @@ flowchart LR
 ## 开源项目
 
 [**holdem-core**](https://github.com/holdemforge/holdem-core)：我们开源的德州扑克工具库（TypeScript），提供牌型判断（单核每秒约 2000 万手，已对全部 133,784,560 种七张牌组合做穷举验证）、精确胜率计算、边池结算和无偏洗牌。MIT 许可。
+
+[**poker-starting-hand-equity**](https://github.com/HoldemForge/poker-starting-hand-equity)：德州扑克和短牌每一手起手牌在 2～9 人桌的翻牌前全押胜率，误差不超过 ±0.05 个百分点，CSV 表格和 npm 包，附可以重跑验证的生成脚本。MIT 许可。也可以直接看免费的[起手牌胜率表](https://holdemforge.com/zh/poker-starting-hand-chart/)。
 
 ## 我们不做的事
 
