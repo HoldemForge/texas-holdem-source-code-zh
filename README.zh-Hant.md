@@ -22,6 +22,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/table-all-in.gif" alt="德州撲克源碼實際運行畫面：九人牌桌，四人全下，翻出公共牌，贏家收走底池" width="260">
+</p>
+
+<p align="center">
   🎮 想先看看實際效果？<a href="#聯絡我們"><b>聯絡我們</b></a>開通專屬演示帳號，線上試玩完整的俱樂部和牌桌。
 </p>
 

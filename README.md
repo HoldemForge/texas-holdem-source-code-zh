@@ -22,6 +22,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/table-all-in.gif" alt="德州扑克源码实际运行画面：九人牌桌，四人全下，翻出公共牌，赢家收走底池" width="260">
+</p>
+
+<p align="center">
   🎮 想先看看实际效果？<a href="#联系我们"><b>联系我们</b></a>开通专属演示账号，在线试玩完整的俱乐部和牌桌。
 </p>
 
