@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 咨询、演示账号、报价 / 諮詢、演示帳號、報價
+    url: https://holdemforge.com/zh/#contact
+    about: 发邮件到 hello@holdemforge.com 或在 Telegram 联系 @holdemforge，24 小时内回复。
+  - name: Telegram @holdemforge
+    url: https://t.me/holdemforge
+    about: 在 Telegram 联系我们 / 在 Telegram 聯絡我們。
+  - name: 安全问题 / 安全問題
+    url: https://github.com/HoldemForge/texas-holdem-source-code-zh/security/policy
+    about: 请私下告诉我们，不要公开提问 / 請私下告訴我們，不要公開提問。

@@ -13,6 +13,15 @@
 </p>
 
 <p align="center">
+  <a href="https://holdemforge.com/zh/texas-holdem-source-code/"><img src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-holdemforge.com-C8963E?style=flat-square" alt="官网：holdemforge.com"></a>
+  <a href="https://t.me/holdemforge"><img src="https://img.shields.io/badge/Telegram-@holdemforge-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram：@holdemforge"></a>
+  <a href="#部署"><img src="https://img.shields.io/badge/%E9%83%A8%E7%BD%B2-Docker_%E4%B8%80%E9%94%AE%E9%83%A8%E7%BD%B2-2496ED?style=flat-square&logo=docker&logoColor=white" alt="部署：Docker 一键部署"></a>
+  <a href="https://holdemforge.com/zh/short-deck-omaha-source-code/"><img src="https://img.shields.io/badge/%E7%8E%A9%E6%B3%95-%E5%BE%B7%E5%B7%9E_%C2%B7_%E7%9F%AD%E7%89%8C_%C2%B7_%E5%A5%A5%E9%A9%AC%E5%93%88-2E7D32?style=flat-square" alt="玩法：德州、短牌、奥马哈"></a>
+  <a href="#技术栈"><img src="https://img.shields.io/badge/%E6%8A%80%E6%9C%AF-Cocos_Creator_%C2%B7_Node.js_%C2%B7_MySQL_%C2%B7_Redis-555555?style=flat-square" alt="技术：Cocos Creator、Node.js、MySQL、Redis"></a>
+  <a href="#我们不做的事"><img src="https://img.shields.io/badge/%E7%BA%AF%E5%A8%B1%E4%B9%90-%E4%B8%8D%E6%B6%89%E5%8F%8A%E5%85%85%E5%80%BC%E6%8F%90%E7%8E%B0-8B1E1E?style=flat-square" alt="纯娱乐，不涉及充值提现"></a>
+</p>
+
+<p align="center">
   <a href="#联系我们"><b>联系我们</b></a> ·
   <a href="https://holdemforge.com/zh/texas-holdem-source-code/">官网</a> ·
   <a href="#交付内容">交付内容</a> ·
@@ -124,7 +133,31 @@ flowchart LR
 - 部署指南、换品牌清单、开源组件许可清单
 - 干净的源码快照：不含测试数据，不含第三方密钥
 
-价格、授权方式和售后支持，欢迎[联系我们](#联系我们)。
+## 购买流程
+
+1. **先试玩**：联系我们开通演示账号，用手机进测试服务器的牌桌玩几局。免费。
+2. **看代码**：屏幕共享，我们带你看源码，并当场从零装一遍。
+3. **付 40%**：交玩家端源码（Cocos Creator 工程）和部署指南。
+4. **付 60%**：交游戏服务器、管理后台、官网和一键部署包，售后从这天算起。
+
+付款用 USDT（TRC-20），直接付给我们，分两笔：先付 40% 拿到玩家端源码，确认没问题再付其余 60%。价格、每种授权包含什么，见官网的[价格和购买流程](https://holdemforge.com/zh/#pricing)。
+
+## 常见问题
+
+**可以先看演示吗？**
+可以。联系我们开通测试服务器上的演示账号，用手机浏览器就能进牌桌试玩；想看源码，可以预约一次屏幕共享。
+
+**玩家需要下载 App 吗？**
+不需要，用手机或电脑的浏览器打开网址就能玩。同一套源码也可以打包成安卓和 iOS 原生 App，可以自己打包，也可以由我们代打包。
+
+**拿到源码后能二次开发吗？**
+能。交付的是完整的项目源码，不是编译后的安装包。用到的都是常见技术：TypeScript、Node.js、MySQL、Redis、Docker，找开发者接手不难，也可以自己借助 AI 开发。
+
+**能按我们的需求定制吗？**
+能。玩法、功能和界面都可以按需求扩展，不限于现有内容。把需求发给我们，评估后报价。
+
+**价格是多少？**
+价格和每种授权包含的内容都在官网：[价格和购买流程](https://holdemforge.com/zh/#pricing)。
 
 ## 开源项目
 

@@ -13,6 +13,15 @@
 </p>
 
 <p align="center">
+  <a href="https://holdemforge.com/zh-hant/texas-holdem-source-code/"><img src="https://img.shields.io/badge/%E5%AE%98%E7%B6%B2-holdemforge.com-C8963E?style=flat-square" alt="官網：holdemforge.com"></a>
+  <a href="https://t.me/holdemforge"><img src="https://img.shields.io/badge/Telegram-@holdemforge-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram：@holdemforge"></a>
+  <a href="#部署"><img src="https://img.shields.io/badge/%E9%83%A8%E7%BD%B2-Docker_%E4%B8%80%E9%8D%B5%E9%83%A8%E7%BD%B2-2496ED?style=flat-square&logo=docker&logoColor=white" alt="部署：Docker 一鍵部署"></a>
+  <a href="https://holdemforge.com/zh-hant/short-deck-omaha-source-code/"><img src="https://img.shields.io/badge/%E7%8E%A9%E6%B3%95-%E5%BE%B7%E5%B7%9E_%C2%B7_%E7%9F%AD%E7%89%8C_%C2%B7_%E5%A5%A7%E9%A6%AC%E5%93%88-2E7D32?style=flat-square" alt="玩法：德州、短牌、奧馬哈"></a>
+  <a href="#技術棧"><img src="https://img.shields.io/badge/%E6%8A%80%E8%A1%93-Cocos_Creator_%C2%B7_Node.js_%C2%B7_MySQL_%C2%B7_Redis-555555?style=flat-square" alt="技術：Cocos Creator、Node.js、MySQL、Redis"></a>
+  <a href="#我們不做的事"><img src="https://img.shields.io/badge/%E7%B4%94%E5%A8%9B%E6%A8%82-%E4%B8%8D%E6%B6%89%E5%8F%8A%E5%85%85%E5%80%BC%E6%8F%90%E7%8F%BE-8B1E1E?style=flat-square" alt="純娛樂，不涉及充值提現"></a>
+</p>
+
+<p align="center">
   <a href="#聯絡我們"><b>聯絡我們</b></a> ·
   <a href="https://holdemforge.com/zh-hant/texas-holdem-source-code/">官網</a> ·
   <a href="#交付內容">交付內容</a> ·
@@ -22,7 +31,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/table-all-in.gif" alt="德州撲克源碼實際運行畫面：九人牌桌，四人全下，翻出公共牌，贏家收走底池" width="260">
+  <img src="assets/table-all-in.gif" alt="德州撲克源碼實際運行畫面：九人牌桌，一人全下、兩人跟注，翻出公共牌，贏家收走底池" width="260">
 </p>
 
 <p align="center">
@@ -122,7 +131,31 @@ flowchart LR
 - 部署指南、換品牌清單、開源元件許可清單
 - 乾淨的源碼快照：不含測試資料，不含第三方金鑰
 
-價格、授權方式和售後支援，歡迎[聯絡我們](#聯絡我們)。
+## 購買流程
+
+1. **先試玩**：聯絡我們開通演示帳號，用手機進測試伺服器的牌桌玩幾局。免費。
+2. **看程式碼**：螢幕共享，我們帶你看源碼，並當場從零裝一遍。
+3. **付 40%**：交玩家端源碼（Cocos Creator 工程）和部署指南。
+4. **付 60%**：交遊戲伺服器、管理後台、官網和一鍵部署包，售後從這天算起。
+
+付款用 USDT（TRC-20），直接付給我們，分兩筆：先付 40% 拿到玩家端源碼，確認沒問題再付其餘 60%。價格、每種授權包含什麼，見官網的[價格和購買流程](https://holdemforge.com/zh-hant/#pricing)。
+
+## 常見問題
+
+**可以先看演示嗎？**
+可以。聯絡我們開通測試伺服器上的演示帳號，用手機瀏覽器就能進牌桌試玩；想看源碼，可以預約一次螢幕共享。
+
+**玩家需要下載 App 嗎？**
+不需要，用手機或電腦的瀏覽器開啟網址就能玩。同一套源碼也可以打包成安卓和 iOS 原生 App，可以自己打包，也可以由我們代打包。
+
+**拿到源碼後能二次開發嗎？**
+能。交付的是完整的專案源碼，不是編譯後的安裝包。用到的都是常見技術：TypeScript、Node.js、MySQL、Redis、Docker，找開發者接手不難，也可以自己藉助 AI 開發。
+
+**能按我們的需求定製嗎？**
+能。玩法、功能和介面都可以按需求擴充，不限於現有內容。把需求發給我們，評估後報價。
+
+**價格是多少？**
+價格和每種授權包含的內容都在官網：[價格和購買流程](https://holdemforge.com/zh-hant/#pricing)。
 
 ## 開源專案
 
