@@ -123,7 +123,7 @@ flowchart LR
     A --> R
 ```
 
-更多技术细节：[系统架构](docs/architecture.md)（服务组成、实时通信、一手牌怎么运行、筹码记账）· [目录结构](docs/project-structure.md)
+更多技术细节：[系统架构](docs/architecture.md)（服务组成、一手牌怎么进行、洗牌、筹码记账）· [目录结构](docs/project-structure.md)
 
 ## 部署
 

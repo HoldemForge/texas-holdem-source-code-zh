@@ -121,7 +121,7 @@ flowchart LR
     A --> R
 ```
 
-更多技術細節：[系統架構](docs/architecture.zh-Hant.md)（服務組成、即時通訊、一手牌怎麼進行、籌碼記帳）· [目錄結構](docs/project-structure.zh-Hant.md)
+更多技術細節：[系統架構](docs/architecture.zh-Hant.md)（服務組成、一手牌怎麼進行、洗牌、籌碼記帳）· [目錄結構](docs/project-structure.zh-Hant.md)
 
 ## 部署
 

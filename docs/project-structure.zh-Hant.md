@@ -88,4 +88,4 @@ Node.js 寫的即時牌局伺服器。牌局全部在伺服器上執行，玩家
 
 ---
 
-想先看看實際效果？[聯絡我們](../README.zh-Hant.md#聯絡我們)開通專屬演示帳號。另見：[系統架構](architecture.md)。
+想先看看實際效果？[聯絡我們](../README.zh-Hant.md#聯絡我們)開通專屬演示帳號。另見：[系統架構](architecture.zh-Hant.md)。
