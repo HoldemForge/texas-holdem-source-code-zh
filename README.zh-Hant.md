@@ -48,6 +48,19 @@ HoldemForge 是一套開箱即用的**德州撲克俱樂部平台源碼**。玩�
 
 > **純娛樂。** 系統中沒有錢包，也沒有充值、提現、兌換功能，籌碼僅用於牌桌計分。
 
+## 核心功能
+
+<table>
+  <tr><th nowrap align="left" valign="top">玩法</th><td>德州撲克 · <a href="https://holdemforge.com/zh-hant/short-deck-omaha-source-code/">短牌（36 張）· 奧馬哈（4 張底牌）</a> · 無限注 / 底池限注 · 2～9 人 · 每桌單獨設定盲注和帶入範圍</td></tr>
+  <tr><th nowrap align="left" valign="top">俱樂部</th><td>建立俱樂部或憑俱樂部號加入 · 任命管理員、管理成員 · 自訂名稱、頭像和公告 · 只有獲得授權的成員才能開桌</td></tr>
+  <tr><th nowrap align="left" valign="top">牌桌</th><td>Straddle · 帶入需會長審批 · 思考加時 · 觀戰 · 桌內聊天 · 發發看 · 發兩次（Run It Twice）· 兩手之間補充籌碼 · 入座同 IP 檢測 · 斷線或切到後台後返回自動重連</td></tr>
+  <tr><th nowrap align="left" valign="top">玩家</th><td>手機號（支援國際區號）或郵箱驗證碼註冊 · 找回密碼 · 個人資料、頭像和簽名 · 歷史牌局與生涯資料 · 通知和訊息中心</td></tr>
+  <tr><th nowrap align="left" valign="top">運營</th><td>主管後台：玩家、俱樂部、廣告、官網內容、簡訊 / 郵件服務商、註冊開關 · 管理員後台：按俱樂部分配權限 · 兩套宣傳官網</td></tr>
+  <tr><th nowrap align="left" valign="top">部署</th><td><a href="#部署">Docker 一鍵部署</a>：自動生成全部金鑰，可自動申請 HTTPS 證書 · 更換域名無需重新打包客戶端 · 更換品牌只需改一處 · 一台 Linux 伺服器和一個域名</td></tr>
+  <tr><th nowrap align="left" valign="top">語言</th><td>簡體中文 · 繁體中文 · English · 日本語 · 한국어</td></tr>
+  <tr><th nowrap align="left" valign="top">定製開發</th><td>支援按需求擴充玩法、功能與介面，不限於以上內容</td></tr>
+</table>
+
 ## 適合誰
 
 | 如果你是 | 可以用它來 |
@@ -57,47 +70,30 @@ HoldemForge 是一套開箱即用的**德州撲克俱樂部平台源碼**。玩�
 | 承接定製開發的團隊 | 換皮後直接交付給客戶 |
 | 想深入學習即時多人遊戲的開發者 | 研究一套完整的 Cocos Creator + Node.js + WebSocket 專案 |
 
-## 功能
-
-**三種玩法**：德州撲克、[短牌（36 張）、奧馬哈（4 張底牌）](https://holdemforge.com/zh-hant/short-deck-omaha-source-code/)。每桌可選無限注或底池限注，2～9 人，盲注和帶入範圍單獨設定。
-
-**俱樂部**：建立俱樂部或憑俱樂部號加入；任命管理員、管理成員；自訂名稱、頭像和公告；只有獲得授權的成員才能開桌。
-
-**牌桌**：支援 Straddle、帶入需會長審批、思考加時、觀戰、桌內聊天、發發看、發兩次（Run It Twice）、兩手之間補充籌碼、入座同 IP 檢測；斷線或切到後台後返回，自動重連。
-
-**玩家**：手機號（支援國際區號）或郵箱驗證碼註冊；找回密碼；個人資料、頭像和簽名；歷史牌局與生涯資料；通知和訊息中心。
-
-**運營**：主管後台（玩家、俱樂部、廣告、官網內容、簡訊 / 郵件服務商、註冊開關）；按俱樂部分配許可權的管理員後台；兩套宣傳官網。
-
-**五種語言**：簡體中文、繁體中文、English、日本語、한국어。
-
-**定製開發**：支援按需求擴充玩法、功能與介面，不限於以上內容。
-
 ## 截圖
 
-<p>
-  <img src="assets/gifs/create-club.gif" alt="建立德州撲克俱樂部：輸入俱樂部名稱和口號，進入新俱樂部" width="200">
-  <img src="assets/gifs/open-table.gif" alt="開桌：盲注 10/20、9 人、2 小時，帶入需審批，進入新牌桌" width="200">
-  <img src="assets/gifs/approve-buy-in.gif" alt="會長在牌桌上審批玩家的帶入申請" width="200">
-</p>
+按使用流程排列：登入 → 建俱樂部 → 開桌 → 牌桌 → 戰績。
 
-**建俱樂部** · **開桌** · **會長審批帶入**
-
-<p>
-  <img src="assets/screenshots/sign-in.jpg" alt="德州撲克源碼登入頁：手機號或郵箱登入" width="200">
-  <img src="assets/screenshots/news.jpg" alt="德州撲克平台首頁的訊息與資訊" width="200">
-  <img src="assets/screenshots/clubs.jpg" alt="我的德州撲克俱樂部：三個俱樂部各有一桌在打" width="200">
-  <img src="assets/screenshots/facing-raise.jpg" alt="九人德州撲克牌桌：面對加註，按底池比例下注" width="200">
-</p>
-
-**德州撲克登入頁** · **平台首頁資訊** · **我的德州撲克俱樂部** · **九人德州撲克牌桌（面對加註）**
-
-<p>
-  <img src="assets/screenshots/omaha.jpg" alt="奧馬哈六人桌，手裡 4 張底牌，按底池比例的下注按鈕" width="200">
-  <img src="assets/screenshots/short-deck.jpg" alt="短牌六人桌攤牌，桌上顯示 6+ 和前注" width="200">
-</p>
-
-**奧馬哈牌桌** · **短牌攤牌**
+<table>
+  <tr>
+    <td align="center" valign="top"><img src="assets/screenshots/sign-in.jpg" alt="德州撲克源碼登入頁：手機號或郵箱登入" width="200"><br><b>① 登入</b><br>手機號或郵箱登入<br><sub>Sign in by phone or email</sub></td>
+    <td align="center" valign="top"><img src="assets/screenshots/news.jpg" alt="德州撲克平台首頁的訊息與資訊" width="200"><br><b>② 首頁</b><br>訊息中心與平台資訊<br><sub>Inbox: messages and news</sub></td>
+    <td align="center" valign="top"><img src="assets/gifs/create-club.gif" alt="建立德州撲克俱樂部：輸入俱樂部名稱和口號，進入新俱樂部" width="200"><br><b>③ 建立俱樂部</b><br>設定名稱與口號，一步建成<br><sub>Create a club</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="assets/screenshots/clubs.jpg" alt="我的德州撲克俱樂部：三個俱樂部各有一桌在打" width="200"><br><b>④ 我的俱樂部</b><br>進行中的牌桌一目瞭然<br><sub>My clubs and their live tables</sub></td>
+    <td align="center" valign="top"><img src="assets/gifs/open-table.gif" alt="開桌：盲注 10/20、9 人、2 小時，帶入需審批，進入新牌桌" width="200"><br><b>⑤ 開桌</b><br>設定盲注、人數和時長<br><sub>Open a table</sub></td>
+    <td align="center" valign="top"><img src="assets/gifs/approve-buy-in.gif" alt="會長在牌桌上審批玩家的帶入申請" width="200"><br><b>⑥ 帶入審批</b><br>會長在牌桌內直接審批<br><sub>Approve buy-ins at the table</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="assets/screenshots/facing-raise.jpg" alt="九人德州撲克牌桌：面對加註，按底池比例下注" width="200"><br><b>⑦ 九人德州撲克牌桌</b><br>按底池比例快捷下注<br><sub>Nine-max Texas Hold'em</sub></td>
+    <td align="center" valign="top"><img src="assets/screenshots/omaha.jpg" alt="奧馬哈六人桌，手裡 4 張底牌，按底池比例的下注按鈕" width="200"><br><b>⑧ 奧馬哈</b><br>4 張底牌，底池限注<br><sub>Pot-Limit Omaha</sub></td>
+    <td align="center" valign="top"><img src="assets/screenshots/short-deck.jpg" alt="短牌六人桌攤牌，桌上顯示 6+ 和前注" width="200"><br><b>⑨ 短牌</b><br>36 張牌，帶前注<br><sub>Short Deck with antes</sub></td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center" valign="top"><img src="assets/screenshots/stats.jpg" alt="德州撲克戰績頁：手數、入池率、翻前加註率、攤牌勝率等生涯資料和最近牌局" width="200"><br><b>⑩ 戰績</b><br>生涯資料與每局記錄<br><sub>Career stats and game history</sub></td>
+  </tr>
+</table>
 
 ## 技術棧
 

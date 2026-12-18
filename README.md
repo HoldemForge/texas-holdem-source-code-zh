@@ -50,6 +50,19 @@ HoldemForge 是一套开箱即用的**德州扑克俱乐部平台源码**。玩�
 
 > **纯娱乐。** 系统中没有钱包，也没有充值、提现、兑换功能，筹码仅用于牌桌计分。
 
+## 核心功能
+
+<table>
+  <tr><th nowrap align="left" valign="top">玩法</th><td>德州扑克 · <a href="https://holdemforge.com/zh/short-deck-omaha-source-code/">短牌（36 张）· 奥马哈（4 张底牌）</a> · 无限注 / 底池限注 · 2～9 人 · 每桌单独设置盲注和带入范围</td></tr>
+  <tr><th nowrap align="left" valign="top">俱乐部</th><td>创建俱乐部或凭俱乐部号加入 · 任命管理员、管理成员 · 自定义名称、头像和公告 · 只有获得授权的成员才能开桌</td></tr>
+  <tr><th nowrap align="left" valign="top">牌桌</th><td>Straddle · 带入需会长审批 · 思考加时 · 观战 · 桌内聊天 · 发发看 · 发两次（Run It Twice）· 两手之间补充筹码 · 入座同 IP 检测 · 断线或切到后台后返回自动重连</td></tr>
+  <tr><th nowrap align="left" valign="top">玩家</th><td>手机号（支持国际区号）或邮箱验证码注册 · 找回密码 · 个人资料、头像和签名 · 历史牌局与生涯数据 · 通知和消息中心</td></tr>
+  <tr><th nowrap align="left" valign="top">运营</th><td>主管后台：玩家、俱乐部、广告、官网内容、短信 / 邮件服务商、注册开关 · 管理员后台：按俱乐部分配权限 · 两套宣传官网</td></tr>
+  <tr><th nowrap align="left" valign="top">部署</th><td><a href="#部署">Docker 一键部署</a>：自动生成全部密钥，可自动申请 HTTPS 证书 · 更换域名无需重新打包客户端 · 更换品牌只需改一处 · 一台 Linux 服务器和一个域名</td></tr>
+  <tr><th nowrap align="left" valign="top">语言</th><td>简体中文 · 繁體中文 · English · 日本語 · 한국어</td></tr>
+  <tr><th nowrap align="left" valign="top">定制开发</th><td>支持按需求扩展玩法、功能与界面，不限于以上内容</td></tr>
+</table>
+
 ## 适合谁
 
 | 如果你是 | 可以用它来 |
@@ -59,47 +72,30 @@ HoldemForge 是一套开箱即用的**德州扑克俱乐部平台源码**。玩�
 | 承接定制开发的团队 | 换皮后直接交付给客户 |
 | 想深入学习实时多人游戏的开发者 | 研究一套完整的 Cocos Creator + Node.js + WebSocket 项目 |
 
-## 功能
-
-**三种玩法**：德州扑克、[短牌（36 张）、奥马哈（4 张底牌）](https://holdemforge.com/zh/short-deck-omaha-source-code/)。每桌可选无限注或底池限注，2～9 人，盲注和带入范围单独设置。
-
-**俱乐部**：创建俱乐部或凭俱乐部号加入；任命管理员、管理成员；自定义名称、头像和公告；只有获得授权的成员才能开桌。
-
-**牌桌**：支持 Straddle、带入需会长审批、思考加时、观战、桌内聊天、发发看、发两次（Run It Twice）、两手之间补充筹码、入座同 IP 检测；断线或切到后台后返回，自动重连。
-
-**玩家**：手机号（支持国际区号）或邮箱验证码注册；找回密码；个人资料、头像和签名；历史牌局与生涯数据；通知和消息中心。
-
-**运营**：主管后台（玩家、俱乐部、广告、官网内容、短信 / 邮件服务商、注册开关）；按俱乐部分配权限的管理员后台；两套宣传官网。
-
-**五种语言**：简体中文、繁體中文、English、日本語、한국어。
-
-**定制开发**：支持按需求扩展玩法、功能与界面，不限于以上内容。
-
 ## 截图
 
-<p>
-  <img src="assets/gifs/create-club.gif" alt="创建德州扑克俱乐部：输入俱乐部名称和口号，进入新俱乐部" width="200">
-  <img src="assets/gifs/open-table.gif" alt="开桌：盲注 10/20、9 人、2 小时，带入需审批，进入新牌桌" width="200">
-  <img src="assets/gifs/approve-buy-in.gif" alt="会长在牌桌上审批玩家的带入申请" width="200">
-</p>
+按使用流程排列：登录 → 建俱乐部 → 开桌 → 牌桌 → 战绩。
 
-**建俱乐部** · **开桌** · **会长审批带入**
-
-<p>
-  <img src="assets/screenshots/sign-in.jpg" alt="德州扑克源码登录页：手机号或邮箱登录" width="200">
-  <img src="assets/screenshots/news.jpg" alt="德州扑克平台首页的消息与资讯" width="200">
-  <img src="assets/screenshots/clubs.jpg" alt="我的德州扑克俱乐部：三个俱乐部各有一桌在打" width="200">
-  <img src="assets/screenshots/facing-raise.jpg" alt="九人德州扑克牌桌：面对加注，按底池比例下注" width="200">
-</p>
-
-**德州扑克登录页** · **平台首页资讯** · **我的德州扑克俱乐部** · **九人德州扑克牌桌（面对加注）**
-
-<p>
-  <img src="assets/screenshots/omaha.jpg" alt="奥马哈六人桌，手里 4 张底牌，按底池比例的下注按钮" width="200">
-  <img src="assets/screenshots/short-deck.jpg" alt="短牌六人桌摊牌，桌上显示 6+ 和前注" width="200">
-</p>
-
-**奥马哈牌桌** · **短牌摊牌**
+<table>
+  <tr>
+    <td align="center" valign="top"><img src="assets/screenshots/sign-in.jpg" alt="德州扑克源码登录页：手机号或邮箱登录" width="200"><br><b>① 登录</b><br>手机号或邮箱登录<br><sub>Sign in by phone or email</sub></td>
+    <td align="center" valign="top"><img src="assets/screenshots/news.jpg" alt="德州扑克平台首页的消息与资讯" width="200"><br><b>② 首页</b><br>消息中心与平台资讯<br><sub>Inbox: messages and news</sub></td>
+    <td align="center" valign="top"><img src="assets/gifs/create-club.gif" alt="创建德州扑克俱乐部：输入俱乐部名称和口号，进入新俱乐部" width="200"><br><b>③ 创建俱乐部</b><br>设置名称与口号，一步建成<br><sub>Create a club</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="assets/screenshots/clubs.jpg" alt="我的德州扑克俱乐部：三个俱乐部各有一桌在打" width="200"><br><b>④ 我的俱乐部</b><br>进行中的牌桌一目了然<br><sub>My clubs and their live tables</sub></td>
+    <td align="center" valign="top"><img src="assets/gifs/open-table.gif" alt="开桌：盲注 10/20、9 人、2 小时，带入需审批，进入新牌桌" width="200"><br><b>⑤ 开桌</b><br>设置盲注、人数和时长<br><sub>Open a table</sub></td>
+    <td align="center" valign="top"><img src="assets/gifs/approve-buy-in.gif" alt="会长在牌桌上审批玩家的带入申请" width="200"><br><b>⑥ 带入审批</b><br>会长在牌桌内直接审批<br><sub>Approve buy-ins at the table</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="assets/screenshots/facing-raise.jpg" alt="九人德州扑克牌桌：面对加注，按底池比例下注" width="200"><br><b>⑦ 九人德州扑克牌桌</b><br>按底池比例快捷下注<br><sub>Nine-max Texas Hold'em</sub></td>
+    <td align="center" valign="top"><img src="assets/screenshots/omaha.jpg" alt="奥马哈六人桌，手里 4 张底牌，按底池比例的下注按钮" width="200"><br><b>⑧ 奥马哈</b><br>4 张底牌，底池限注<br><sub>Pot-Limit Omaha</sub></td>
+    <td align="center" valign="top"><img src="assets/screenshots/short-deck.jpg" alt="短牌六人桌摊牌，桌上显示 6+ 和前注" width="200"><br><b>⑨ 短牌</b><br>36 张牌，带前注<br><sub>Short Deck with antes</sub></td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center" valign="top"><img src="assets/screenshots/stats.jpg" alt="德州扑克战绩页：手数、入池率、翻前加注率、摊牌胜率等生涯数据和最近牌局" width="200"><br><b>⑩ 战绩</b><br>生涯数据与每局记录<br><sub>Career stats and game history</sub></td>
+  </tr>
+</table>
 
 ## 技术栈
 
