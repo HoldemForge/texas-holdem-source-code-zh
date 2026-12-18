@@ -76,6 +76,14 @@ HoldemForge 是一套開箱即用的**德州撲克俱樂部平台源碼**。玩�
 ## 截圖
 
 <p>
+  <img src="assets/gifs/create-club.gif" alt="建立德州撲克俱樂部：輸入俱樂部名稱和口號，進入新俱樂部" width="200">
+  <img src="assets/gifs/open-table.gif" alt="開桌：盲注 10/20、9 人、2 小時，帶入需審批，進入新牌桌" width="200">
+  <img src="assets/gifs/approve-buy-in.gif" alt="會長在牌桌上審批玩家的帶入申請" width="200">
+</p>
+
+**建俱樂部** · **開桌** · **會長審批帶入**
+
+<p>
   <img src="assets/screenshots/sign-in.jpg" alt="德州撲克源碼登入頁：手機號或郵箱登入" width="200">
   <img src="assets/screenshots/news.jpg" alt="德州撲克平台首頁的訊息與資訊" width="200">
   <img src="assets/screenshots/clubs.jpg" alt="我的德州撲克俱樂部：三個俱樂部各有一桌在打" width="200">

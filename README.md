@@ -78,6 +78,14 @@ HoldemForge 是一套开箱即用的**德州扑克俱乐部平台源码**。玩�
 ## 截图
 
 <p>
+  <img src="assets/gifs/create-club.gif" alt="创建德州扑克俱乐部：输入俱乐部名称和口号，进入新俱乐部" width="200">
+  <img src="assets/gifs/open-table.gif" alt="开桌：盲注 10/20、9 人、2 小时，带入需审批，进入新牌桌" width="200">
+  <img src="assets/gifs/approve-buy-in.gif" alt="会长在牌桌上审批玩家的带入申请" width="200">
+</p>
+
+**建俱乐部** · **开桌** · **会长审批带入**
+
+<p>
   <img src="assets/screenshots/sign-in.jpg" alt="德州扑克源码登录页：手机号或邮箱登录" width="200">
   <img src="assets/screenshots/news.jpg" alt="德州扑克平台首页的消息与资讯" width="200">
   <img src="assets/screenshots/clubs.jpg" alt="我的德州扑克俱乐部：三个俱乐部各有一桌在打" width="200">
